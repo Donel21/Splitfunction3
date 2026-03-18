@@ -43,7 +43,7 @@ namespace Splitfunction3
                      if(s == keywords[i])
 
                         {
-                            WriteLine($"chatbot: {reponce[i]}");
+                            WriteLine($"chatbot {reponce[i]}");
                         }
                     }
 
